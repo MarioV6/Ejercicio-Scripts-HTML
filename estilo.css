@@ -1,0 +1,46 @@
+#num1 {
+  font-family: Comic Sans MS;
+  width: 100px;
+  border: 2px solid purple;
+  padding: 10px;
+  margin: 10px;
+}
+#num2 {
+    font-family: Comic Sans MS;
+  width: 100px;
+  border: 2px solid purple;
+  padding: 10px;
+  margin: 10px;
+}
+h1{
+
+    color: purple;
+  font-family: Comic Sans MS;
+  font-size: 300%;
+  border: 2px;
+}
+div {
+
+  width: 300px;
+  border: 15px solid purple;
+  padding: 20px;
+  margin: 20px;
+}
+#operation{
+    font-family: Comic Sans MS;
+  width: 200px;
+  border: 2px solid purple;
+  padding: 10px;
+  margin: 10px;
+}
+#calculate{
+    font-family: Comic Sans MS;
+    background-color: rgb(10, 66, 185);
+  width: 70px;
+  border: 2px solid rgb(41, 29, 199);
+  padding: 10px;
+  margin: 10px;
+}
+#calculate:hover {
+  background-color: rgb(63, 105, 196);
+}
